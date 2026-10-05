@@ -1,0 +1,28 @@
+{
+  "system": "Chignolin full protein",
+  "pdb": "chignolin/Full_protein/full_chignolin_opt.pdb",
+  "basis": "def2-svp",
+  "functional_for_orbitals": "B3LYP",
+  "dispersion_correction": "none in CASCI Hamiltonian",
+  "charge": 0,
+  "multiplicity": 1,
+  "atoms": 138,
+  "electrons": 570,
+  "ao_basis_functions": 1383,
+  "b3lyp_energy_hartree": -3819.6109524294297,
+  "active_electrons": 6,
+  "active_orbitals": 6,
+  "active_mo_indices_zero_based": [
+    282,
+    283,
+    284,
+    285,
+    286,
+    287
+  ],
+  "ncore": 282,
+  "casci_energy_hartree": -3796.61527615874,
+  "casci_minus_b3lyp_hartree": 22.995676270689728,
+  "casci_converged": true,
+  "runtime_seconds": 1706.265504360199
+}

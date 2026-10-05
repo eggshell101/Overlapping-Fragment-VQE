@@ -1,0 +1,50 @@
+{
+  "input_pdb": "/mnt/c/Users/Admin/Desktop/vqe/chignolin/Full_protein/full_chignolin_opt.pdb",
+  "method": "B3LYP/def2-SVP + CASCI",
+  "functional": "B3LYP",
+  "basis": "def2-SVP",
+  "D3BJ_included": false,
+  "charge": 0,
+  "spin": 0,
+  "multiplicity": 1,
+  "natm": 138,
+  "nelectron": 570,
+  "nao": 1383,
+  "nmo": 1383,
+  "nocc": 285,
+  "B3LYP_energy_Ha": -3819.610952429379,
+  "memory_GB": 64,
+  "active_spaces": [
+    {
+      "nelec": 8,
+      "norb": 8
+    },
+    {
+      "nelec": 10,
+      "norb": 10
+    },
+    {
+      "nelec": 12,
+      "norb": 12
+    },
+    {
+      "nelec": 14,
+      "norb": 14
+    },
+    {
+      "nelec": 16,
+      "norb": 16
+    }
+  ],
+  "note": "6e/6o was previously completed and is not rerun.",
+  "cases": [
+    {
+      "nelec": 10,
+      "norb": 10,
+      "multiplicity": 1,
+      "nalpha": 5,
+      "nbeta": 5,
+      "determinants": 63504,
+      "ci_vector_gb_estimate": 0.0004731416702270508,
+      "ncore": 280,
+      "active_mo_start_1based": 

@@ -1,0 +1,35 @@
+
+NOTE: This is VQE in the def2-SVP electronic Hamiltonian using B3LYP orbitals. D3BJ is not included in the VQE Hamiltonian.
+
+==============================================================================
+GENERAL-PURPOSE PURE VQE MACHINE — B3LYP/def2-SVP
+==============================================================================
+PDB:                 chignolin/mutation/I23/G7A_I23_opt.pdb
+Basis:               def2-svp
+Charge:              0
+Multiplicity:        1
+Active electrons:    6
+Active orbitals:     6
+VQE layers:          2
+Restarts:            10
+Max evaluations:     2000
+Seed:                151
+==============================================================================
+
+[1/6] Reading PDB...
+  atoms = 24
+
+[2/6] Building molecular system...
+  electrons = 92
+  AO basis functions = 228
+
+[3/6] Running B3LYP...
+Traceback (most recent call last):
+  File "/mnt/c/Users/Admin/Desktop/vqe/vqe_machine_b3lyp_memory_safe.py", line 1512, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/c/Users/Admin/Desktop/vqe/vqe_machine_b3lyp_memory_safe.py", line 1355, in main
+    mf = run_b3lyp(mol)
+  File "/mnt/c/Users/Admin/Desktop/vqe/vqe_machine_b3lyp_memory_safe.py", line 354, in run_b3lyp
+    raise RuntimeError("B3LYP calculation did not converge.")
+RuntimeError: B3LYP calculation did not converge.

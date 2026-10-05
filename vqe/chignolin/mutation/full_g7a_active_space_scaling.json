@@ -1,0 +1,54 @@
+{
+  "input_pdb": "/mnt/c/Users/Admin/Desktop/vqe/chignolin/mutation/G7A_mutant_xtb_opt.pdb",
+  "method": "B3LYP/def2-SVP + CASCI",
+  "functional": "B3LYP",
+  "basis": "def2-SVP",
+  "D3BJ_included": false,
+  "charge": 0,
+  "spin": 0,
+  "multiplicity": 1,
+  "natm": 145,
+  "nelectron": 582,
+  "nao": 1427,
+  "nmo": 1427,
+  "nocc": 291,
+  "B3LYP_energy_Ha": -3861.290599406093,
+  "memory_GB": 64,
+  "active_spaces": [
+    {
+      "nelec": 6,
+      "norb": 6
+    },
+    {
+      "nelec": 8,
+      "norb": 8
+    },
+    {
+      "nelec": 10,
+      "norb": 10
+    },
+    {
+      "nelec": 12,
+      "norb": 12
+    },
+    {
+      "nelec": 14,
+      "norb": 14
+    },
+    {
+      "nelec": 16,
+      "norb": 16
+    }
+  ],
+  "note": "Complete active-space scaling study from 6e/6o through 16e/16o.",
+  "cases": [
+    {
+      "nelec": 8,
+      "norb": 8,
+      "multiplicity": 1,
+      "nalpha": 4,
+      "nbeta": 4,
+      "determinants": 4900,
+      "ci_vector_gb_estimate": 3.650784492492676e-05,
+      "ncore": 287,
+      "active_mo_start_1based": 
