@@ -1,0 +1,117 @@
+{
+  "protein": "Chignolin",
+  "fragment": "F2",
+  "method": "PairVQE",
+  "ansatz": "Original symmetry-preserving singlet-pair PairVQEAnsatz",
+  "layers": 2,
+  "active_electrons": 6,
+  "active_orbitals": 6,
+  "n_qubits": 12,
+  "pair_excitations": [
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ]
+  ],
+  "orbital_rotations": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "parameters_per_layer": 14,
+  "total_parameters": 28,
+  "casci_energy_hartree": -2154.25715072827,
+  "original_pairvqe_energy_hartree": -2154.2570536124163,
+  "original_pairvqe_error_hartree": 9.711585380500765e-05,
+  "original_pairvqe_error_kcal_mol": 0.06094111834436926,
+  "qiskit_statevector_energy_hartree": -2154.2570536124063,
+  "qiskit_statevector_error_hartree": 9.711586380944937e-05,
+  "qiskit_statevector_error_kcal_mol": 0.06094112462225122,
+  "hf_energy_hartree": -2154.2567781843254,
+  "particle_number": 6.0,
+  "s2": -1.916182708056384e-26,
+  "total_evaluations": 20000,
+  "restart_energies_hartree": [
+    -2154.257048820968,
+    -2154.257010913478,
+    -2154.257049004103,
+    -2154.2570470275978,
+    -2154.2570528989777,
+    -2154.2570458707055,
+    -2154.2570020602307,
+    -2154.2570536124163,
+    -2154.257046267436,
+    -2154.257030048393
+  ],
+  "restart_success": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "optimizer": "COBYLA",
+  "maxiter_per_restart": 2000,
+  "restarts": 10,
+  "seed": 151,
+  "initial_scale": 0.05,
+  "qiskit_circuit_depth": 39,
+  "qiskit_circuit_size": 44,
+  "qpy_file": "C:\\Users\\Admin\\Desktop\\vqe\\ibm_quantum\\ideal_results\\circuits\\F2_PairVQE.qpy",
+  "parameter_file": "C:\\Users\\Admin\\Desktop\\vqe\\ibm_quantum\\ideal_results\\circuits\\F2_PairVQE_parameters.npy",
+  "elapsed_seconds": 625.5284008979797
+}
